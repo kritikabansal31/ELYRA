@@ -11,6 +11,9 @@ import { useWishlist } from '../context/WishlistContext';
 import { useToast } from './PageEffects.jsx';
 import { fmt, stars } from '../utils/format.js';
 
+const FALLBACK_IMG =
+  'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85';
+
 export default function ShopCard({ item }) {
   const { addItem } = useCart();
   const { has, toggleWish } = useWishlist();
@@ -28,10 +31,25 @@ export default function ShopCard({ item }) {
     toast(saved ? 'Removed from wishlist' : 'Saved to wishlist — ' + item.name);
   }
 
+  function handleImgError(e) {
+    if (e.target.src !== FALLBACK_IMG) {
+      e.target.src = FALLBACK_IMG;
+    }
+  }
+
+  const altText = item.material
+    ? `${item.name} — ${item.material}`
+    : item.name;
+
   return (
     <article className="shop-card">
       <div className="shop-card__img-wrap">
-        <img src={item.img} alt={item.name} loading="lazy" />
+        <img
+          src={item.img}
+          alt={altText}
+          loading="lazy"
+          onError={handleImgError}
+        />
         {item.tag && (
           <span className={'shop-card__tag' + (item.tag === 'Sale' ? ' shop-card__tag--sale' : '')}>
             {item.tag}

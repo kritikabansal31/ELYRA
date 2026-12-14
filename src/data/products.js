@@ -39,7 +39,7 @@ export const bags = [
   { id:'b1',  name:'The Lien Bag',          material:'Pebbled Leather · Slate',  price:5999,  old:7999,  tag:'New',  cat:'shoulder', img:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85&auto=format&fit=crop', rating:5 },
   { id:'b2',  name:'Saddle Bag Mini',      material:'Smooth Leather · Caramel',price:3499,  old:0,     tag:'New',  cat:'mini',     img:'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=85&auto=format&fit=crop', rating:5 },
   { id:'b3',  name:'Tote Canvas Bag',       material:'Waxed Canvas · Tan',      price:2199,  old:0,     tag:'',     cat:'tote',     img:'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=85&auto=format&fit=crop', rating:4 },
-  { id:'b4',  name:'Clutch Evening Bag',    material:'Satin · Champagne',       price:2799,  old:3999,  tag:'Sale', cat:'clutch',   img:'https://images.unsplash.com/photo-1682745230951-8a5aa9a474a0?w=600&q=85&auto=format&fit=crop', rating:4 },
+  { id:'b4',  name:'Clutch Evening Bag',    material:'Satin · Champagne',       price:2799,  old:3999,  tag:'Sale', cat:'clutch',   img:'https://images.unsplash.com/photo-1742626181959-f6442aea029b?auto=format&fit=crop&w=1000&q=85', rating:4 },
   { id:'b5',  name:'Structured Top-Handle', material:'Box Calf · Burgundy',      price:8499,  old:10999, tag:'Sale', cat:'shoulder', img:'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=85&auto=format&fit=crop', rating:5 },
   { id:'b6',  name:'Bucket Drawstring Bag', material:'Nappa Leather · Stone',   price:4999,  old:0,     tag:'New',  cat:'shoulder', img:'https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=85&auto=format&fit=crop', rating:4 },
   { id:'b7',  name:'Oversized Shopper',     material:'Italian Leather · Ivory',  price:6299,  old:7999,  tag:'Sale', cat:'tote',     img:'https://images.unsplash.com/photo-1563904092230-7ec217b65fe2?w=600&q=85&auto=format&fit=crop', rating:4 },
@@ -93,10 +93,10 @@ export const kidswear = [
 
 // Sunglasses — from sunglasses.html
 export const sunglasses = [
-  { id:'sg1',  name:'Aviator Frame',     material:'Gold Metal · Grey Lens',   price:1299,  old:0,    tag:'New',  cat:'aviator', img:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=85&auto=format&fit=crop', rating:5 },
+  { id:'sg1',  name:'Aviator Frame',     material:'Gold Metal · Grey Lens',   price:1299,  old:0,    tag:'New',  cat:'aviator', img:'https://images.unsplash.com/photo-1711223499758-8aef018b720e?auto=format&fit=crop&w=1000&q=85', rating:5 },
   { id:'sg2',  name:'Cat Eye Shades',    material:'Acetate · Tortoise',      price:1499,  old:1999, tag:'Sale', cat:'cat-eye', img:'https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&q=85&auto=format&fit=crop', rating:5 },
   { id:'sg3',  name:'Round Wire Frame',  material:'Titanium · Rose Gold',    price:2199,  old:0,    tag:'New',  cat:'round',   img:'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=85&auto=format&fit=crop', rating:4 },
-  { id:'sg4',  name:'Oversized Square',  material:'Acetate · Black',         price:1799,  old:2399, tag:'Sale', cat:'square',  img:'https://images.unsplash.com/photo-1553735945-ea7a6c7f9b60?w=600&q=85&auto=format&fit=crop', rating:4 },
+  { id:'sg4',  name:'Oversized Square',  material:'Acetate · Black',         price:1799,  old:2399, tag:'Sale', cat:'square',  img:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=85', rating:4 },
   { id:'sg5',  name:'Slim Aviator',      material:'Silver Steel · Blue Lens',price:1599, old:0,    tag:'',     cat:'aviator', img:'https://images.unsplash.com/photo-1623699782760-df3af02c1a81?w=600&q=85&auto=format&fit=crop', rating:5 },
   { id:'sg6',  name:'Retro Cat Eye',     material:'Acetate · Red',           price:1299,  old:1699, tag:'Sale', cat:'cat-eye', img:'https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?w=600&q=85&auto=format&fit=crop', rating:4 },
   { id:'sg7',  name:'Panto Round',       material:'Acetate · Havana',        price:1899,  old:0,    tag:'New',  cat:'round',   img:'https://images.unsplash.com/photo-1577803645773-f96470509666?w=600&q=85&auto=format&fit=crop', rating:4 },
@@ -123,9 +123,9 @@ export const watches = [
 export const womenswear = [
   { id:'w1', name:'Salwar Suits',    material:'', price:8499,  old:0, tag:'', cat:'all', img:'https://th.bing.com/th/id/R.f256a66922702aa046420d0de5f77030?rik=%2fu6AtpedaV0ICw&riu=http%3a%2f%2fshomiofficial.com%2fcdn%2fshop%2fproducts%2f081_547d6cea-360b-48ec-8afd-8ffeae777ba4.jpg%3fv%3d1656669464&ehk=exxMsXy0WQvBkWt%2f0APQv8QzWerCKsrJV67OPuDjvMA%3d&risl=&pid=ImgRaw&r=0', rating:5 },
   { id:'w2', name:'Tops',            material:'', price:5999,  old:0, tag:'', cat:'all', img:'https://i.pinimg.com/474x/01/fe/b7/01feb71c892be69675b6311b4b758cc8.jpg?nii=t', rating:5 },
-  { id:'w3', name:'Wrap Midi Skirt', material:'', price:3299,  old:0, tag:'', cat:'all', img:'https://image.made-in-china.com/2f0j00BbwkrUTECdcV/Women-Dresses-Simple-Classy-Long-Bodycon-Dress-Tropical-Elegant-Casual-Pleated.jpg', rating:5 },
-  { id:'w4', name:'Lehenge',         material:'', price:7199,  old:0, tag:'', cat:'all', img:'https://tse1.mm.bing.net/th/id/OIP.bbwwfuUoOouMPQWPV0e17gHaJ4?r=0&w=720&h=960&rs=1&pid=ImgDetMain&o=7&rm=3', rating:5 },
-  { id:'w5', name:'Hoodies',         material:'', price:11999, old:0, tag:'', cat:'all', img:'https://5.imimg.com/data5/ANDROID/Default/2023/11/362474834/JF/MI/RW/135279971/product-jpeg-1000x1000.jpg', rating:5 },
+  { id:'w3', name:'Wrap Midi Skirt', material:'', price:3299,  old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1677677159237-a36fcffe4516?auto=format&fit=crop&w=1000&q=85', rating:5 },
+  { id:'w4', name:'Lehenge',         material:'', price:7199,  old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1774625286661-40c519051cd2?auto=format&fit=crop&w=1000&q=85', rating:5 },
+  { id:'w5', name:'Hoodies',         material:'', price:11999, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1542925581-8db3deffbebb?auto=format&fit=crop&w=1000&q=85', rating:5 },
 ];
 
 // Jewellery — from the static jewellery.html
@@ -167,26 +167,26 @@ export const menswearHome = [
 export const makeupHome = [
   { id:'mkm1', name:'concealer',                material:'8 Shades',      price:699,  old:0, tag:'', cat:'all', img:'https://static.thcdn.com/images/large/original/productimg/1600/1600/12655788-1735005269660213.jpg', rating:5 },
   { id:'mkm2', name:'Eyeshadow',               material:'All Skin Tones',price:1499, old:0, tag:'', cat:'all', img:'https://png.pngtree.com/png-clipart/20230425/original/pngtree-eyeshadow-palette-makeup-eye-makeup-color-png-image_9099962.png', rating:5 },
-  { id:'mkm3', name:'Skin Finish Foundation',   material:'12 Shades',    price:999,  old:0, tag:'', cat:'all', img:'https://i5.walmartimages.com/seo/Maybelline-Fit-Me-Matte-Poreless-Liquid-Foundation-Makeup-238-Rich-Tan-1-fl-oz_c2c0ccfc-8e83-4dbc-bafe-52f598f93184.5eaa35cce34bb0ba0c9d5617026a4181.jpeg', rating:5 },
+  { id:'mkm3', name:'Skin Finish Foundation',   material:'12 Shades',    price:999,  old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1557205465-f3762edea6d3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D', rating:5 },
   { id:'mkm4', name:'Makeup Brushes',           material:'',              price:1199, old:0, tag:'', cat:'all', img:'https://m.media-amazon.com/images/I/71F1K2oHiHL.jpg', rating:5 },
   { id:'mkm5', name:'Intense Kajal',             material:'Black / Brown',  price:349,  old:0, tag:'', cat:'all', img:'https://media6.ppl-media.com/tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/348562/insight-intense-kohl-kajal-0-35gm-14-15-15_1_display_1710743271_5262184c.jpg', rating:5 },
 ];
 
 // Sunglasses home-section products (static, from index.html)
 export const sunglassesHome = [
-  { id:'sgh1', name:'Aviator Classic',  material:'Gold / Silver',    price:1299, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&q=80&auto=format&fit=crop', rating:5 },
+  { id:'sgh1', name:'Aviator Classic',  material:'Gold / Silver',    price:1299, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1711223499758-8aef018b720e?auto=format&fit=crop&w=1000&q=85', rating:5 },
   { id:'sgh2', name:'Round Tortoise',  material:'Tortoise / Black',price:999,  old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1508296695146-257a814070b4?w=500&q=80&auto=format&fit=crop', rating:5 },
   { id:'sgh3', name:'Cat Eye Noir',    material:'Black / Ivory',    price:1499, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&q=80&auto=format&fit=crop', rating:5 },
-  { id:'sgh4', name:'Square Oversize', material:'Brown / Sand',     price:1699, old:0, tag:'', cat:'all', img:'https://th.bing.com/th/id/OIP.8wm0nTaYlvuW2Guy3GY8TAHaHa?w=216&h=216&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3', rating:5 },
+  { id:'sgh4', name:'Square Oversize', material:'Brown / Sand',     price:1699, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=85', rating:5 },
   { id:'sgh5', name:'Sport Shield',    material:'Black / Smoke',    price:1899, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1577803645773-f96470509666?w=500&q=80&auto=format&fit=crop', rating:5 },
 ];
 
 // Bags home-section products (static, from index.html)
 export const bagsHome = [
-  { id:'bh1', name:'Shoulder bags',   material:'Ecru / Black',  price:2199, old:0, tag:'', cat:'all', img:'https://cdna.lystit.com/photos/coachoutlet/663ac44d/coach-outlet-BeigePink-Teri-Shoulder-Bag-In-Signature-Canvas.jpeg', rating:5 },
+  { id:'bh1', name:'Shoulder bags',   material:'Ecru / Black',  price:2199, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1657603334984-65dff4699d76?auto=format&fit=crop&w=1000&q=85', rating:5 },
   { id:'bh2', name:'Saddle Bag Mini', material:'Tan / Brown',   price:3499, old:0, tag:'', cat:'all', img:'https://th.bing.com/th/id/OIP.6hPnZ2RWBdAXM2wkh6_jFgHaIA?w=204&h=220&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3', rating:5 },
-  { id:'bh3', name:'Laptop bag',      material:'Slate / Ivory', price:2999, old:0, tag:'', cat:'all', img:'https://tse3.mm.bing.net/th/id/OIP.GaGH8ukDkoMeTRkk2bfXpQHaHa?r=0&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3', rating:5 },
-  { id:'bh4', name:'Evening Clutch', material:'Gold / Black',  price:1899, old:0, tag:'', cat:'all', img:'https://i5.walmartimages.com/seo/Clutch-Purses-for-Women-Evening-Bags-Party-Clutches-Handbag-With-Detachable-Chain-Strap-for-Cocktail-Party-Black-Wedding-Purses-with-Pleated_82fd5820-a796-45be-a905-c308bf94df14.5822c35a215b066551d46a559df37b1a.jpeg', rating:5 },
+  { id:'bh3', name:'Laptop bag',      material:'Slate / Ivory', price:2999, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1763034179057-acad3a072568?auto=format&fit=crop&w=1000&q=85', rating:5 },
+  { id:'bh4', name:'Evening Clutch', material:'Gold / Black',  price:1899, old:0, tag:'', cat:'all', img:'https://images.unsplash.com/photo-1742626181959-f6442aea029b?auto=format&fit=crop&w=1000&q=85', rating:5 },
   { id:'bh5', name:'Crossbody Slim',  material:'Camel / Noir',  price:2799, old:0, tag:'', cat:'all', img:'https://www.baggallini.com/dw/image/v2/BJGK_PRD/on/demandware.static/-/Sites-baggallini-products/default/dweef2de78/images/hi-res/ETB716_B0298_04.jpg', rating:5 },
 ];
 
